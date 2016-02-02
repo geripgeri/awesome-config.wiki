@@ -14,6 +14,7 @@ Go right | ``Mod4 + right``
 Go to the last  | ``Mod4 + Esc``
 Go to next Non empty left tag | ``alt + left``
 Go to next Non empty right tag | ``alt + right``
+Go to Tag number | ``Mod4 + 1...9``
 
 ### Client focus
 
