@@ -45,6 +45,8 @@ Decrease number of column windows. | ``Mod4 + Ctrl + h``
 Change the layout of the current tag. |  ``Mod4 + Space``
 Change back to the previous layout of the current tag. |  ``Mod4 + Shift + Space``
 Restore (=unminimize) a client. | ``Mod4 + Ctrl + n``
+Toggle full screen | ``Mod4 + f``
+Quit from application | ``Mod4 + q``
 
 ### User applications
 
@@ -64,6 +66,8 @@ Open secondary browser in incognito mode | chromium --incognito | ``Mod4 + Ctrl 
 Open text editor | subl | ``Mod4 + s``
 Open image editor | gimp | ``Mod4 + g``
 Open file manager | nautilus | ``Mod4 + e``
+Run custom command | | ``Mod4 + r``
+Run Lua command | | ``Mod4 + x``
 
 ### ALSA volume control
 Description | Shortcut
