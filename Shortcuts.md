@@ -55,10 +55,36 @@ Drop down terminal | ``urxvtc`` or ``xterm``  | ``Mod4 + z``
 Show calendar | | ``Alt + c``
 Show music player | ncmpcpp |  ``Alt + x`` |
 Take a screenshot | gnome-screenshot --interactive | ``Alt +  p`` 
+Lock screen & mute volume & turn off the screen | amixer -D pulse set Master 1+ toggle && xset dpms force off && i3lock -e -f -c 000000 | ``Mod4 + l``
+Open browser | firefox | ``Mod4 + w``
+Open developer browser | firefox-aurora | ``Mod4 + Shift + w``
+Open browser in private mode | firefox --private-window | ``Mod4 + Ctrl + w``
+Open secondary browser | chromium | ``Mod4 + i``
+Open secondary browser in incognito mode | chromium --incognito | ``Mod4 + Ctrl + i``
+Open text editor | subl | ``Mod4 + s``
+Open image editor | gimp | ``Mod4 + g``
+Open file manager | nautilus | ``Mod4 + e``
+
+### ALSA volume control
+Description | Shortcut
+--- | --- 
+Raise Volume | ``Mod4 + Up`` or ``XF86AudioRaiseVolume``
+Lower Volume | ``Mod4 + Down`` or ``XF86AudioLowerVolume``
+Toggle mute  | ``Mod4 + m`` or ``XF86AudioMute``
+Set volume to 100% |  ``Mod4 + XF86AudioRaiseVolume``
+
+### MPD control
+Description | Shortcut
+--- | --- 
+Pause | ``Alt + Ctrl`` Up`` or ``XF86AudioPlay``
+Stop | ``Alt + Ctrl`` Down``
+Previous |  ``Alt + Ctrl`` Left`` or ``XF86AudioPrev``
+Next |  ``Alt + Ctrl`` Right`` or ``XF86AudioNext``
 
 ### Misc
-Description | Shortcut
----  | ---
-Show menu | ``Mod4 + a``
-Show/Hide Wibox | ``Mod4 + b``
-Show menubar |  ``Mod4 + p``
+Description | command | Shortcut
+---  | --- | ---
+Show menu | | ``Mod4 + a``
+Show/Hide Wibox | | ``Mod4 + b``
+Show menubar | | ``Mod4 + p``
+Copy to clipboard | xsel -p -o \| xsel -i -b | ``Mod4 + c``
