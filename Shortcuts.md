@@ -29,7 +29,7 @@ Set focus by direction down | ``Mod4 + j``
 Set focus by direction up | ``Mod4 + k``
 Set focus by direction left | ``Mod4 + h``
 **!FIX IT!** Set focus by direction right | ``Mod4 + l``
-Panic mode, allways switch to screen 1, tag 2 named 'IDE' ;)  | ``alt + a``
+Panic mode, allways switch to screen 1, tag 2 named 'IDE' ;)  | ``Alt + a``
 Set focus to relative next relative screen | ``Mod4 + Control + j``
 Set focus to relative next relative screen | ``Mod4 + Control + k``
 Jump to the client that received the urgent hint first. | ``Mod4 + u``
