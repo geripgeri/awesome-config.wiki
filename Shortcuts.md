@@ -4,6 +4,8 @@ Description |Command| Shortcut
 --- | --- | ---
 Restart Awesome | awesome.restart | ``Mod4 + Ctrl + r``
 Quit from Awesome | awesome.quit | ``Mod4 + Shift + q``
+Toggle the floating state of a client | ``Mod4 + Ctrl + Space``
+Get the master window | ``Mod4 + Ctrl + Return``
 
 ### Tag browsing
 
