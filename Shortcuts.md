@@ -4,8 +4,6 @@ Description |Command| Shortcut
 --- | --- | ---
 Restart Awesome | awesome.restart | ``Mod4 + Ctrl + r``
 Quit from Awesome | awesome.quit | ``Mod4 + Shift + q``
-Toggle the floating state of a client | ``Mod4 + Ctrl + Space``
-Get the master window | ``Mod4 + Ctrl + Return``
 
 ### Tag browsing
 
@@ -46,9 +44,14 @@ Increase number of column windows. | ``Mod4 + Ctrl + l``
 Decrease number of column windows. | ``Mod4 + Ctrl + h``
 Change the layout of the current tag. |  ``Mod4 + Space``
 Change back to the previous layout of the current tag. |  ``Mod4 + Shift + Space``
+Minimize  a client | ``Mod4 + n``
 Restore (=unminimize) a client. | ``Mod4 + Ctrl + n``
 Toggle full screen | ``Mod4 + f``
 Quit from application | ``Mod4 + q``
+Toggle the floating state of a client | ``Mod4 + Ctrl + Space``
+Get the master window | ``Mod4 + Ctrl + Return``
+Move a client to a screen | ``Mod4 + o``
+Move a client to the top of every other windows | ``Mod4 + t``
 
 ### User applications
 
