@@ -2,7 +2,7 @@
 
 Description |Command| Shortcut
 --- | --- | ---
-Restart Awesome | awesome.restart | ``Mod4 + Ctrl + r``
+Restart Awesome | awesome.restart | ``Mod4 + Control + r``
 Quit from Awesome | awesome.quit | ``Mod4 + Shift + q``
 
 ### Tag browsing
@@ -15,6 +15,9 @@ Go to the last  | ``Mod4 + Esc``
 Go to next Non empty left tag | ``alt + left``
 Go to next Non empty right tag | ``alt + right``
 Go to Tag number | ``Mod4 + 1...9``
+Toggle tag | ``Mod4 + Control + 1...9``
+Move client to tag | ``Mod4 + Shift + 1...9``
+Toggle tag | ``Mod4 + Control + Shift + 1...9``
 
 ### Client focus
 
@@ -27,8 +30,8 @@ Set focus by direction up | ``Mod4 + k``
 Set focus by direction left | ``Mod4 + h``
 **!FIX IT!** Set focus by direction right | ``Mod4 + l``
 Panic mode, allways switch to screen 1, tag 2 named 'IDE' ;)  | ``alt + a``
-Set focus to relative next relative screen | ``Mod4 + Ctrl + j``
-Set focus to relative next relative screen | ``Mod4 + Ctrl + k``
+Set focus to relative next relative screen | ``Mod4 + Control + j``
+Set focus to relative next relative screen | ``Mod4 + Control + k``
 Jump to the client that received the urgent hint first. | ``Mod4 + u``
 
 ### Layout manipulation
@@ -41,16 +44,16 @@ Increase master width of the client | ``Alt + Shift + l``
 Decrease master width of the client | ``Alt + Shift + h``
 Increase the number of master windows | ``Mod4 + Shift + l``
 Decrease the number of master windows | ``Mod4 + Shift + h``
-Increase number of column windows. | ``Mod4 + Ctrl + l``
-Decrease number of column windows. | ``Mod4 + Ctrl + h``
+Increase number of column windows. | ``Mod4 + Control + l``
+Decrease number of column windows. | ``Mod4 + Control + h``
 Change the layout of the current tag. |  ``Mod4 + Space``
 Change back to the previous layout of the current tag. |  ``Mod4 + Shift + Space``
 Minimize  a client | ``Mod4 + n``
-Restore (=unminimize) a client. | ``Mod4 + Ctrl + n``
+Restore (=unminimize) a client. | ``Mod4 + Control + n``
 Toggle full screen | ``Mod4 + f``
 Quit from application | ``Mod4 + q``
-Toggle the floating state of a client | ``Mod4 + Ctrl + Space``
-Get the master window | ``Mod4 + Ctrl + Return``
+Toggle the floating state of a client | ``Mod4 + Control + Space``
+Get the master window | ``Mod4 + Control + Return``
 Move a client to a screen | ``Mod4 + o``
 Move a client to the top of every other windows | ``Mod4 + t``
 
@@ -66,9 +69,9 @@ Take a screenshot | gnome-screenshot --interactive | ``Alt +  p``
 Lock screen & mute volume & turn off the screen | amixer -D pulse set Master 1+ toggle && xset dpms force off && i3lock -e -f -c 000000 | ``Mod4 + l``
 Open browser | firefox | ``Mod4 + w``
 Open developer browser | firefox-aurora | ``Mod4 + Shift + w``
-Open browser in private mode | firefox --private-window | ``Mod4 + Ctrl + w``
+Open browser in private mode | firefox --private-window | ``Mod4 + Control + w``
 Open secondary browser | chromium | ``Mod4 + i``
-Open secondary browser in incognito mode | chromium --incognito | ``Mod4 + Ctrl + i``
+Open secondary browser in incognito mode | chromium --incognito | ``Mod4 + Control + i``
 Open text editor | subl | ``Mod4 + s``
 Open image editor | gimp | ``Mod4 + g``
 Open file manager | nautilus | ``Mod4 + e``
@@ -86,10 +89,10 @@ Set volume to 100% |  ``Mod4 + XF86AudioRaiseVolume``
 ### MPD control
 Description | Shortcut
 --- | --- 
-Pause | ``Alt + Ctrl`` Up`` or ``XF86AudioPlay``
-Stop | ``Alt + Ctrl`` Down``
-Previous |  ``Alt + Ctrl`` Left`` or ``XF86AudioPrev``
-Next |  ``Alt + Ctrl`` Right`` or ``XF86AudioNext``
+Pause | ``Alt + Control`` Up`` or ``XF86AudioPlay``
+Stop | ``Alt + Control`` Down``
+Previous |  ``Alt + Control`` Left`` or ``XF86AudioPrev``
+Next |  ``Alt + Control`` Right`` or ``XF86AudioNext``
 
 ### Misc
 Description | command | Shortcut
