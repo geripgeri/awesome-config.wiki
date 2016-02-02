@@ -36,11 +36,24 @@ Description | Shortcut
 Client swap to next layout | ``Mod4 + Shift + j``
 Client swap to previous layout | ``Mod4 + Shift + k``
 Switch client (a.k.a. Alt + Tab on Windows | ``Mod4 + Tab``
+Increase master width of the client | ``Alt + Shift + l``
+Decrease master width of the client | ``Alt + Shift + h``
+Increase the number of master windows | ``Mod4 + Shift + l``
+Decrease the number of master windows | ``Mod4 + Shift + h``
+Increase number of column windows. | ``Mod4 + Ctrl + l``
+Decrease number of column windows. | ``Mod4 + Ctrl + h``
+Change the layout of the current tag. |  ``Mod4 + Space``
+Change back to the previous layout of the current tag. |  ``Mod4 + Shift + Space``
+Restore (=unminimize) a client. | ``Mod4 + Ctrl + n``
 
 ### User applications
 
 Description |Command| Shortcut
 --- | --- | --- 
+Open terminal | ``urxvtc`` or ``xterm`` | ``Mod4 + Return``
+Drop down terminal | ``urxvtc`` or ``xterm``  | ``Mod4 + z``
+Show calendar | | ``Alt + c``
+Show music player | ncmpcpp |  ``Alt + x`` |
 Take a screenshot | gnome-screenshot --interactive | ``Alt +  p`` 
 
 ### Misc
@@ -48,3 +61,4 @@ Description | Shortcut
 ---  | ---
 Show menu | ``Mod4 + a``
 Show/Hide Wibox | ``Mod4 + b``
+Show menubar |  ``Mod4 + p``
