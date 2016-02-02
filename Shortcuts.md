@@ -89,10 +89,10 @@ Set volume to 100% |  ``Mod4 + XF86AudioRaiseVolume``
 ### MPD control
 Description | Shortcut
 --- | --- 
-Pause | ``Alt + Control`` Up`` or ``XF86AudioPlay``
-Stop | ``Alt + Control`` Down``
-Previous |  ``Alt + Control`` Left`` or ``XF86AudioPrev``
-Next |  ``Alt + Control`` Right`` or ``XF86AudioNext``
+Pause | ``Alt + Control + Up`` or ``XF86AudioPlay``
+Stop | ``Alt + Control + Down``
+Previous |  ``Alt + Control + Left`` or ``XF86AudioPrev``
+Next |  ``Alt + Control + Right`` or ``XF86AudioNext``
 
 ### Misc
 Description | command | Shortcut
