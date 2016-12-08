@@ -101,3 +101,4 @@ Show menu | | ``Mod4`` + ``a``
 Show/Hide Wibox | | ``Mod4`` + ``b``
 Show menubar | | ``Mod4`` + ``p``
 Copy to clipboard | xsel -p -o \| xsel -i -b | ``Mod4`` + ``c``
+Change between keyboard layouts | setxkbmap | ``Alt`` + ``Shift_L``
