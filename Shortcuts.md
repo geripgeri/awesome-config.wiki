@@ -103,3 +103,11 @@ Show menubar | | ``Mod4`` + ``p``
 Copy to clipboard | xsel -p -o \| xsel -i -b | ``Mod4`` + ``c``
 Change between keyboard layouts | setxkbmap | ``Alt`` + ``Shift_L``
 Toggle Redshift | redshift | ``Mod4`` + ``Shift`` + ``T``
+
+### Misc
+Description | command | Shortcut
+---  | --- | ---
+Increase brightness with 10% | light -A 10 | ``XF86MonBrightnessUp``
+Decrease brightness with 10% | light -U 10 | ``XF86MonBrightnessDown``
+Increase brightness with 10% | light -A 10 | ``Mod4`` + ``Alt`` + ``Up``
+Decrease brightness with 10% | light -U 10 | ``Mod4`` + ``Alt`` + ``Down``
