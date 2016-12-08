@@ -19,6 +19,15 @@ Toggle tag | ``Mod4`` + ``Control`` + ``1...9``
 Move client to tag | ``Mod4`` + ``Shift`` + ``1...9``
 Toggle tag | ``Mod4`` + ``Control`` + ``Shift`` + ``1...9``
 
+### Dynamic Tag actions
+--- | ---
+Add new tag | ``modkey`` + ``Shift`` + ``n``
+Rename tag | ``modkey`` + ``Shift`` + ``r``
+Move to next tag | ``modkey`` + ``Shift`` + ``Right``
+Move to previous tag | ``modkey`` + ``Shift`` + ``Left``
+Delete tag | ``modkey`` + ``Shift`` + ``d``
+
+
 ### Client focus
 
 Description | Shortcut
