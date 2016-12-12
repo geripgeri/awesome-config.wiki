@@ -20,6 +20,8 @@ Move client to tag | ``Mod4`` + ``Shift`` + ``1...9``
 Toggle tag | ``Mod4`` + ``Control`` + ``Shift`` + ``1...9``
 
 ### Dynamic Tag actions
+
+Description | Shortcut
 --- | ---
 Add new tag | ``modkey`` + ``Shift`` + ``n``
 Rename tag | ``modkey`` + ``Shift`` + ``r``
